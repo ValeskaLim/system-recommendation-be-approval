@@ -8,7 +8,9 @@ import { fileURLToPath } from "url";
 import contractJSON from "./artifacts/contracts/FinalizeTeam.sol/TeamFinalizeRegistry.json" assert { type: "json" };
 const app = express();
 app.use(cors({
-  origin: "http://localhost:5173",
+  origin: [
+    "http://localhost:5173",
+    "https://app.sunibhall.site"],
   credentials: true,
 }));
 
